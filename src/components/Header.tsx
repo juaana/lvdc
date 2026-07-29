@@ -17,7 +17,7 @@ export function Header() {
     <header className="border-b border-[#74A9D8]/40 flex flex-wrap items-stretch justify-between bg-black sticky top-0 z-50">
 
 
-      <div className="py-[1.2rem] px-[1.5rem] md:px-[3rem] border-r border-zinc-800">
+      <div className="py-[1.2rem] px-6 md:px-12 border-r border-zinc-800">
         <div className="font-ibm-plex-mono text-[0.6rem] tracking-[0.3rem] text-[#74A9D8] uppercase mb-[0.3rem]">
           República Argentina
         </div>
