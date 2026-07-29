@@ -10,11 +10,13 @@ import './index.css'
 import { Header } from './components/Header'
 import { Ticker } from './components/Ticker'
 import { Footer } from './components/Footer'
+import { Hero } from './components/Hero'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <Header />
     <Ticker />
+    <Hero />
     <Footer />
   </StrictMode>,
 )
